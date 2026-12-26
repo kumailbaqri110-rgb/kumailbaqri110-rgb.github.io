@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>TesAli sign-in</title>
+<style>body{font:17px -apple-system,sans-serif;background:#111;color:#eee;display:grid;place-items:center;min-height:100vh;margin:0}a{color:#ff6b6b}</style>
+<p><a id="open" href="#">Return to TesAli</a></p>
+<script>
+  // Hands Tesla's answer to the app on this phone. Nothing is stored or sent.
+  const back = 'tesali://tesla' + location.search;
+  document.getElementById('open').href = back;
+  if (location.search) location.replace(back);
+</script>
+</html>
